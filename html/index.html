@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="scoreboard" class="scoreboard hidden">
+        <div class="scoreboard-header">
+            <div class="server-info">
+                <h1 id="header-title">PLAYERS</h1>
+                <div class="player-count">
+                    <span id="current-players">0</span> / <span id="max-players">32</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scoreboard-content">
+            <table class="player-table">
+                <thead>
+                    <tr>
+                        <th id="id-header" class="id-column">ID</th>
+                        <th id="name-header">NAME</th>
+                        <th id="ping-header" class="ping-column">PING</th>
+                    </tr>
+                </thead>
+                <tbody id="player-list">
+                    <!-- Players will be inserted here by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
